@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Net-Sentinel | Network Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanner-container">
+        <div class="scanner-header">
+            <div class="status-light" id="status-light"></div>
+            <h1>NET-SENTINEL v1.0</h1>
+        </div>
+
+        <div class="main-display">
+            <div class="ip-box">
+                <span class="label">SIZNING IP MANZILINGIZ:</span>
+                <h2 id="ip-address">SKANERLANMOQDA...</h2>
+            </div>
+            
+            <div class="grid-stats">
+                <div class="stat-item"><span>Joylashuv:</span> <b id="location">-</b></div>
+                <div class="stat-item"><span>Provayder:</span> <b id="isp">-</b></div>
+                <div class="stat-item"><span>Ulanish turi:</span> <b id="version">-</b></div>
+                <div class="stat-item"><span>Xavfsizlik:</span> <b id="security">TEKSHIRILMOQDA</b></div>
+            </div>
+        </div>
+
+        <div class="map-preview" id="map-info">
+            <p>Tarmoq trafigi: <span id="traffic-count">0</span> kb/s</p>
+            <div class="progress-bar"><div id="progress-fill"></div></div>
+        </div>
+
+        <button onclick="scanNetwork()" id="scan-btn">QAYTA SKANERLASH</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
